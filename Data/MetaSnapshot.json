@@ -11406,13 +11406,13 @@
         "name": "TFT Flow",
         "url": "https://tftflow.com",
         "stats": false,
-        "updatedAt": "2027-01-01T05:08:45Z"
+        "updatedAt": "2027-01-01T11:10:55Z"
       },
       {
         "id": "metatft",
         "name": "MetaTFT",
         "url": "https://www.metatft.com/comps",
-        "updatedAt": "2027-01-01T05:08:45Z",
+        "updatedAt": "2027-01-01T11:10:55Z",
         "stats": true,
         "comps": [
           {
@@ -11509,20 +11509,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 578274,
-              "avg": 4.095,
-              "top4": 0.5829,
-              "win": 0.1429,
-              "play": 0.059,
+              "games": 587264,
+              "avg": 4.089,
+              "top4": 0.5841,
+              "win": 0.1438,
+              "play": 0.0594,
               "places": [
-                0.1429,
-                0.1623,
-                0.1468,
+                0.1438,
+                0.1629,
+                0.1465,
                 0.1309,
-                0.1187,
-                0.1086,
-                0.0997,
-                0.0901
+                0.1184,
+                0.1085,
+                0.0992,
+                0.0899
               ]
             }
           },
@@ -11618,20 +11618,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 658240,
-              "avg": 4.136,
-              "top4": 0.5593,
-              "win": 0.1629,
-              "play": 0.0671,
+              "games": 666691,
+              "avg": 4.133,
+              "top4": 0.5601,
+              "win": 0.1628,
+              "play": 0.0674,
               "places": [
-                0.1629,
-                0.151,
-                0.1261,
+                0.1628,
+                0.1514,
+                0.1264,
                 0.1194,
-                0.1201,
-                0.1186,
-                0.1126,
-                0.0893
+                0.12,
+                0.1185,
+                0.1125,
+                0.089
               ]
             }
           },
@@ -11747,20 +11747,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 235647,
-              "avg": 4.16,
-              "top4": 0.5833,
-              "win": 0.092,
-              "play": 0.024,
+              "games": 235960,
+              "avg": 4.162,
+              "top4": 0.5834,
+              "win": 0.0917,
+              "play": 0.0238,
               "places": [
-                0.092,
+                0.0917,
                 0.1764,
-                0.1694,
-                0.1456,
-                0.1286,
-                0.1123,
-                0.0978,
-                0.078
+                0.1692,
+                0.1461,
+                0.1283,
+                0.1122,
+                0.098,
+                0.0782
               ]
             }
           },
@@ -11861,20 +11861,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 265759,
-              "avg": 4.182,
-              "top4": 0.554,
-              "win": 0.1488,
-              "play": 0.0271,
+              "games": 270110,
+              "avg": 4.184,
+              "top4": 0.5542,
+              "win": 0.1483,
+              "play": 0.0273,
               "places": [
-                0.1488,
-                0.141,
-                0.1338,
-                0.1304,
-                0.1289,
-                0.1216,
+                0.1483,
+                0.1405,
+                0.1346,
+                0.1308,
+                0.1287,
+                0.1214,
                 0.1096,
-                0.086
+                0.0861
               ]
             }
           },
@@ -11990,20 +11990,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 534720,
-              "avg": 4.218,
-              "top4": 0.5494,
-              "win": 0.1766,
+              "games": 538941,
+              "avg": 4.217,
+              "top4": 0.5496,
+              "win": 0.1763,
               "play": 0.0545,
               "places": [
-                0.1766,
-                0.1403,
-                0.12,
-                0.1125,
+                0.1763,
+                0.1406,
+                0.1202,
+                0.1126,
                 0.1071,
-                0.1088,
+                0.1087,
                 0.1152,
-                0.1195
+                0.1194
               ]
             }
           },
@@ -12091,20 +12091,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 192331,
-              "avg": 4.238,
+              "games": 194652,
+              "avg": 4.239,
               "top4": 0.5473,
-              "win": 0.1344,
-              "play": 0.0196,
+              "win": 0.134,
+              "play": 0.0197,
               "places": [
-                0.1344,
-                0.1441,
-                0.137,
-                0.1318,
-                0.1284,
-                0.1232,
-                0.1127,
-                0.0884
+                0.134,
+                0.144,
+                0.1369,
+                0.1323,
+                0.1282,
+                0.1234,
+                0.1131,
+                0.088
               ]
             }
           },
@@ -12205,17 +12205,17 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 627895,
+              "games": 628224,
               "avg": 4.26,
-              "top4": 0.542,
-              "win": 0.1472,
-              "play": 0.064,
+              "top4": 0.5419,
+              "win": 0.1471,
+              "play": 0.0635,
               "places": [
-                0.1472,
-                0.1316,
-                0.1312,
+                0.1471,
                 0.1319,
-                0.1274,
+                0.1312,
+                0.1318,
+                0.1275,
                 0.1208,
                 0.112,
                 0.0978
@@ -12308,20 +12308,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 377483,
+              "games": 378292,
               "avg": 4.263,
-              "top4": 0.5585,
+              "top4": 0.5582,
               "win": 0.0923,
-              "play": 0.0385,
+              "play": 0.0382,
               "places": [
                 0.0923,
-                0.1454,
-                0.1629,
-                0.158,
-                0.142,
-                0.1223,
-                0.1023,
-                0.0749
+                0.1453,
+                0.1624,
+                0.1582,
+                0.1425,
+                0.122,
+                0.1024,
+                0.075
               ]
             }
           },
@@ -12413,20 +12413,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 121920,
-              "avg": 4.316,
-              "top4": 0.5366,
-              "win": 0.1128,
+              "games": 122969,
+              "avg": 4.315,
+              "top4": 0.537,
+              "win": 0.1125,
               "play": 0.0124,
               "places": [
-                0.1128,
-                0.147,
-                0.1419,
-                0.1348,
-                0.133,
-                0.1255,
+                0.1125,
+                0.1466,
+                0.1424,
+                0.1355,
+                0.1332,
+                0.125,
                 0.1139,
-                0.0911
+                0.0909
               ]
             }
           },
@@ -12527,20 +12527,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 276305,
-              "avg": 4.323,
-              "top4": 0.5405,
-              "win": 0.1033,
-              "play": 0.0282,
+              "games": 275956,
+              "avg": 4.324,
+              "top4": 0.5403,
+              "win": 0.1029,
+              "play": 0.0279,
               "places": [
-                0.1033,
-                0.1357,
-                0.1514,
-                0.1501,
-                0.1405,
-                0.1265,
-                0.1088,
-                0.0838
+                0.1029,
+                0.1355,
+                0.1517,
+                0.1502,
+                0.1401,
+                0.1268,
+                0.1093,
+                0.0836
               ]
             }
           },
@@ -12578,17 +12578,6 @@
                 "stars": 1,
                 "build": [
                   "DA_Frontman19_Emblem"
-                ],
-                "items": [],
-                "artifacts": []
-              },
-              {
-                "apiName": "DA_Taliyah19",
-                "name": "Taliyah",
-                "cost": 5,
-                "stars": 1,
-                "build": [
-                  "DA_Renegade19_Emblem"
                 ],
                 "items": [],
                 "artifacts": []
@@ -12652,20 +12641,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 70328,
-              "avg": 4.351,
-              "top4": 0.5334,
-              "win": 0.1126,
+              "games": 70932,
+              "avg": 4.353,
+              "top4": 0.5329,
+              "win": 0.1122,
               "play": 0.0072,
               "places": [
-                0.1126,
-                0.1416,
-                0.1429,
-                0.1364,
-                0.1304,
-                0.1232,
-                0.114,
-                0.0989
+                0.1122,
+                0.1418,
+                0.1433,
+                0.1357,
+                0.1305,
+                0.1227,
+                0.1147,
+                0.0991
               ]
             }
           },
@@ -12766,20 +12755,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 56640,
-              "avg": 4.393,
-              "top4": 0.5091,
-              "win": 0.1599,
+              "games": 57690,
+              "avg": 4.391,
+              "top4": 0.5097,
+              "win": 0.1596,
               "play": 0.0058,
               "places": [
-                0.1599,
-                0.1299,
-                0.1109,
-                0.1085,
-                0.1138,
-                0.125,
-                0.1293,
-                0.1228
+                0.1596,
+                0.1303,
+                0.1113,
+                0.1084,
+                0.1132,
+                0.1251,
+                0.1296,
+                0.1224
               ]
             }
           },
@@ -12880,20 +12869,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 547010,
-              "avg": 4.427,
-              "top4": 0.5103,
-              "win": 0.1423,
-              "play": 0.0558,
+              "games": 550819,
+              "avg": 4.428,
+              "top4": 0.51,
+              "win": 0.1421,
+              "play": 0.0557,
               "places": [
-                0.1423,
-                0.1147,
-                0.126,
-                0.1273,
+                0.1421,
+                0.1148,
+                0.1257,
+                0.1274,
                 0.1269,
-                0.124,
-                0.1212,
-                0.1176
+                0.1242,
+                0.1215,
+                0.1175
               ]
             }
           },
@@ -12991,20 +12980,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 202996,
-              "avg": 4.5,
-              "top4": 0.4947,
-              "win": 0.142,
+              "games": 204952,
+              "avg": 4.501,
+              "top4": 0.4942,
+              "win": 0.1415,
               "play": 0.0207,
               "places": [
-                0.142,
+                0.1415,
                 0.1175,
-                0.1146,
-                0.1206,
-                0.1215,
-                0.1253,
+                0.115,
+                0.1203,
+                0.122,
+                0.1257,
                 0.1303,
-                0.1282
+                0.1278
               ]
             }
           },
@@ -13094,37 +13083,46 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 59573,
-              "avg": 4.554,
-              "top4": 0.4948,
-              "win": 0.0834,
+              "games": 60719,
+              "avg": 4.551,
+              "top4": 0.4954,
+              "win": 0.0841,
               "play": 0.0061,
               "places": [
-                0.0834,
-                0.122,
-                0.142,
-                0.1474,
-                0.1463,
-                0.134,
-                0.123,
-                0.1018
+                0.0841,
+                0.1222,
+                0.1419,
+                0.1472,
+                0.1459,
+                0.1339,
+                0.1232,
+                0.1016
               ]
             }
           },
           {
-            "title": "Hyperpop Teemo",
+            "title": "Hyperpop Seraphine",
             "style": "RR LV.5",
             "tier": "B",
             "url": "https://www.metatft.com/comps",
             "mainChampion": {
-              "apiName": "DA_Kobuko19",
-              "name": "Kobuko",
-              "cost": 1
+              "apiName": "DA_Seraphine19_Indie",
+              "name": "Seraphine",
+              "cost": 2
             },
             "mainItem": {},
             "mainAugment": {},
             "augments": [],
             "champions": [
+              {
+                "apiName": "DA_Seraphine19_Indie",
+                "name": "Seraphine",
+                "cost": 2,
+                "stars": 3,
+                "build": [],
+                "items": [],
+                "artifacts": []
+              },
               {
                 "apiName": "DA_Kobuko19",
                 "name": "Kobuko",
@@ -13138,15 +13136,6 @@
                 "apiName": "DA_Ziggs19",
                 "name": "Ziggs",
                 "cost": 1,
-                "stars": 3,
-                "build": [],
-                "items": [],
-                "artifacts": []
-              },
-              {
-                "apiName": "DA_Seraphine19_Indie",
-                "name": "Seraphine",
-                "cost": 2,
                 "stars": 3,
                 "build": [],
                 "items": [],
@@ -13223,20 +13212,134 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 274570,
-              "avg": 4.584,
-              "top4": 0.4808,
-              "win": 0.1404,
-              "play": 0.028,
+              "games": 275906,
+              "avg": 4.582,
+              "top4": 0.4816,
+              "win": 0.14,
+              "play": 0.0279,
               "places": [
-                0.1404,
+                0.14,
                 0.1075,
-                0.1148,
-                0.1181,
+                0.1156,
+                0.1185,
                 0.1196,
-                0.125,
-                0.1333,
-                0.1413
+                0.1251,
+                0.1327,
+                0.1411
+              ]
+            }
+          },
+          {
+            "title": "Pentakill Mordekaiser Olaf",
+            "style": "Fast 8",
+            "tier": "B",
+            "url": "https://www.metatft.com/comps",
+            "mainChampion": {
+              "apiName": "DA_Mordekaiser19",
+              "name": "Mordekaiser",
+              "cost": 5
+            },
+            "mainItem": {
+              "apiName": "DA_Frontman19_Emblem"
+            },
+            "mainAugment": {},
+            "augments": [],
+            "champions": [
+              {
+                "apiName": "DA_Mordekaiser19",
+                "name": "Mordekaiser",
+                "cost": 5,
+                "stars": 1,
+                "build": [
+                  "DA_Mosher19_Emblem"
+                ],
+                "items": [],
+                "artifacts": []
+              },
+              {
+                "apiName": "DA_Yorick19",
+                "name": "Yorick",
+                "cost": 4,
+                "stars": 1,
+                "build": [
+                  "DA_Frontman19_Emblem"
+                ],
+                "items": [],
+                "artifacts": []
+              }
+            ],
+            "board": [
+              {
+                "apiName": "DA_Gnar19",
+                "name": "Gnar",
+                "cost": 1,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Olaf19",
+                "name": "Olaf",
+                "cost": 1,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Karthus19",
+                "name": "Karthus",
+                "cost": 2,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Swain19",
+                "name": "Swain",
+                "cost": 3,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Viego19",
+                "name": "Viego",
+                "cost": 3,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Kayle19",
+                "name": "Kayle",
+                "cost": 4,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Locke19",
+                "name": "Locke",
+                "cost": 4,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Yorick19",
+                "name": "Yorick",
+                "cost": 4,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Mordekaiser19",
+                "name": "Mordekaiser",
+                "cost": 5,
+                "stars": 1
+              }
+            ],
+            "altBuilds": [],
+            "stats": {
+              "games": 231220,
+              "avg": 4.592,
+              "top4": 0.4844,
+              "win": 0.0986,
+              "play": 0.0234,
+              "places": [
+                0.0986,
+                0.1196,
+                0.1298,
+                0.1363,
+                0.1397,
+                0.1309,
+                0.1251,
+                0.1199
               ]
             }
           },
@@ -13325,134 +13428,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 32921,
-              "avg": 4.59,
-              "top4": 0.4884,
-              "win": 0.0506,
+              "games": 33239,
+              "avg": 4.598,
+              "top4": 0.4873,
+              "win": 0.0505,
               "play": 0.0034,
               "places": [
-                0.0506,
-                0.1189,
-                0.1535,
-                0.1654,
-                0.1629,
-                0.1535,
-                0.1171,
-                0.0781
-              ]
-            }
-          },
-          {
-            "title": "Pentakill Mordekaiser Olaf",
-            "style": "Fast 8",
-            "tier": "B",
-            "url": "https://www.metatft.com/comps",
-            "mainChampion": {
-              "apiName": "DA_Mordekaiser19",
-              "name": "Mordekaiser",
-              "cost": 5
-            },
-            "mainItem": {
-              "apiName": "DA_Frontman19_Emblem"
-            },
-            "mainAugment": {},
-            "augments": [],
-            "champions": [
-              {
-                "apiName": "DA_Mordekaiser19",
-                "name": "Mordekaiser",
-                "cost": 5,
-                "stars": 1,
-                "build": [
-                  "DA_Mosher19_Emblem"
-                ],
-                "items": [],
-                "artifacts": []
-              },
-              {
-                "apiName": "DA_Yorick19",
-                "name": "Yorick",
-                "cost": 4,
-                "stars": 1,
-                "build": [
-                  "DA_Frontman19_Emblem"
-                ],
-                "items": [],
-                "artifacts": []
-              }
-            ],
-            "board": [
-              {
-                "apiName": "DA_Gnar19",
-                "name": "Gnar",
-                "cost": 1,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Olaf19",
-                "name": "Olaf",
-                "cost": 1,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Karthus19",
-                "name": "Karthus",
-                "cost": 2,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Viego19",
-                "name": "Viego",
-                "cost": 3,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Garen19",
-                "name": "Garen",
-                "cost": 4,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Kayle19",
-                "name": "Kayle",
-                "cost": 4,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Yorick19",
-                "name": "Yorick",
-                "cost": 4,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Mordekaiser19",
-                "name": "Mordekaiser",
-                "cost": 5,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Nidalee19",
-                "name": "Nidalee",
-                "cost": 5,
-                "stars": 1
-              }
-            ],
-            "altBuilds": [],
-            "stats": {
-              "games": 229878,
-              "avg": 4.59,
-              "top4": 0.4847,
-              "win": 0.0986,
-              "play": 0.0234,
-              "places": [
-                0.0986,
-                0.1197,
-                0.1296,
-                0.1368,
-                0.1396,
-                0.1312,
-                0.125,
-                0.1194
+                0.0505,
+                0.1177,
+                0.1542,
+                0.1649,
+                0.1622,
+                0.1542,
+                0.1175,
+                0.0789
               ]
             }
           },
@@ -13547,20 +13536,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 34798,
-              "avg": 4.62,
-              "top4": 0.4913,
-              "win": 0.0419,
+              "games": 34982,
+              "avg": 4.624,
+              "top4": 0.4897,
+              "win": 0.0417,
               "play": 0.0035,
               "places": [
-                0.0419,
-                0.1231,
-                0.1584,
-                0.1679,
-                0.159,
-                0.1434,
-                0.1203,
-                0.086
+                0.0417,
+                0.1234,
+                0.1585,
+                0.1661,
+                0.1591,
+                0.1444,
+                0.121,
+                0.0858
               ]
             }
           },
@@ -13672,20 +13661,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 449750,
-              "avg": 4.685,
-              "top4": 0.4509,
-              "win": 0.1608,
-              "play": 0.0459,
+              "games": 468895,
+              "avg": 4.681,
+              "top4": 0.4517,
+              "win": 0.161,
+              "play": 0.0474,
               "places": [
-                0.1608,
+                0.161,
                 0.1035,
-                0.0905,
-                0.096,
-                0.1077,
-                0.1286,
-                0.1515,
-                0.1613
+                0.0911,
+                0.0961,
+                0.1078,
+                0.1284,
+                0.151,
+                0.1612
               ]
             }
           },
@@ -13792,20 +13781,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 98870,
-              "avg": 4.7,
-              "top4": 0.445,
-              "win": 0.1589,
-              "play": 0.0101,
+              "games": 99433,
+              "avg": 4.696,
+              "top4": 0.4456,
+              "win": 0.1594,
+              "play": 0.01,
               "places": [
-                0.1589,
-                0.0875,
-                0.0948,
-                0.1038,
-                0.1183,
-                0.1351,
-                0.1485,
-                0.1531
+                0.1594,
+                0.0881,
+                0.0943,
+                0.1039,
+                0.1182,
+                0.1347,
+                0.1491,
+                0.1524
               ]
             }
           },
@@ -13889,20 +13878,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 35976,
-              "avg": 4.734,
-              "top4": 0.4424,
-              "win": 0.121,
+              "games": 36784,
+              "avg": 4.732,
+              "top4": 0.4427,
+              "win": 0.1221,
               "play": 0.0037,
               "places": [
-                0.121,
-                0.0914,
-                0.1061,
-                0.1239,
-                0.1354,
-                0.1458,
-                0.1473,
-                0.1291
+                0.1221,
+                0.0921,
+                0.1049,
+                0.1237,
+                0.1334,
+                0.1467,
+                0.1479,
+                0.1293
               ]
             }
           },
@@ -13998,20 +13987,151 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 50813,
-              "avg": 4.79,
-              "top4": 0.4381,
-              "win": 0.111,
-              "play": 0.0052,
+              "games": 50744,
+              "avg": 4.788,
+              "top4": 0.4385,
+              "win": 0.1107,
+              "play": 0.0051,
               "places": [
-                0.111,
-                0.0986,
-                0.1086,
+                0.1107,
+                0.0985,
+                0.1093,
                 0.12,
-                0.1288,
-                0.1412,
-                0.1501,
-                0.1418
+                0.1294,
+                0.141,
+                0.1492,
+                0.1419
+              ]
+            }
+          },
+          {
+            "title": "Beach Pop Vladimir Syndra",
+            "style": "Fast 9",
+            "tier": "C",
+            "url": "https://www.metatft.com/comps",
+            "mainChampion": {
+              "apiName": "DA_Vladimir19",
+              "name": "Vladimir",
+              "cost": 5
+            },
+            "mainItem": {
+              "apiName": "DA_Frontman19_Emblem"
+            },
+            "mainAugment": {},
+            "augments": [],
+            "champions": [
+              {
+                "apiName": "DA_Vladimir19",
+                "name": "Vladimir",
+                "cost": 5,
+                "stars": 1,
+                "build": [
+                  "DA_Oceansong19_Emblem"
+                ],
+                "items": [],
+                "artifacts": []
+              },
+              {
+                "apiName": "DA_Zac19",
+                "name": "Zac",
+                "cost": 4,
+                "stars": 1,
+                "build": [
+                  "DA_Frontman19_Emblem"
+                ],
+                "items": [],
+                "artifacts": []
+              },
+              {
+                "apiName": "DA_Taliyah19",
+                "name": "Taliyah",
+                "cost": 5,
+                "stars": 1,
+                "build": [
+                  "DA_Renegade19_Emblem"
+                ],
+                "items": [],
+                "artifacts": []
+              }
+            ],
+            "board": [
+              {
+                "apiName": "DA_Taric19",
+                "name": "Taric",
+                "cost": 1,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Zoe19",
+                "name": "Zoe",
+                "cost": 1,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Renekton19",
+                "name": "Renekton",
+                "cost": 2,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Syndra19",
+                "name": "Syndra",
+                "cost": 3,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Graves19",
+                "name": "Graves",
+                "cost": 4,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Zac19",
+                "name": "Zac",
+                "cost": 4,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Nunu19",
+                "name": "Nunu & Willump",
+                "cost": 5,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Pyke19",
+                "name": "Pyke",
+                "cost": 5,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Taliyah19",
+                "name": "Taliyah",
+                "cost": 5,
+                "stars": 1
+              },
+              {
+                "apiName": "DA_Vladimir19",
+                "name": "Vladimir",
+                "cost": 5,
+                "stars": 1
+              }
+            ],
+            "altBuilds": [],
+            "stats": {
+              "games": 42670,
+              "avg": 4.791,
+              "top4": 0.453,
+              "win": 0.0627,
+              "play": 0.0043,
+              "places": [
+                0.0627,
+                0.1096,
+                0.1378,
+                0.1429,
+                0.1446,
+                0.1422,
+                0.1337,
+                0.1265
               ]
             }
           },
@@ -14083,28 +14203,28 @@
                 "stars": 3
               },
               {
-                "apiName": "DA_TwistedFate19",
-                "name": "Twisted Fate",
-                "cost": 5,
+                "apiName": "DA_Yorick19",
+                "name": "Yorick",
+                "cost": 4,
                 "stars": 1
               }
             ],
             "altBuilds": [],
             "stats": {
-              "games": 57615,
+              "games": 58258,
               "avg": 4.821,
               "top4": 0.4366,
-              "win": 0.1142,
+              "win": 0.1139,
               "play": 0.0059,
               "places": [
-                0.1142,
+                0.1139,
                 0.1102,
-                0.1029,
-                0.1092,
-                0.119,
-                0.1322,
-                0.1449,
-                0.1673
+                0.1027,
+                0.1097,
+                0.1202,
+                0.131,
+                0.145,
+                0.1672
               ]
             }
           },
@@ -14211,20 +14331,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 41722,
-              "avg": 4.871,
-              "top4": 0.4109,
-              "win": 0.1511,
+              "games": 42309,
+              "avg": 4.874,
+              "top4": 0.4098,
+              "win": 0.1513,
               "play": 0.0043,
               "places": [
-                0.1511,
-                0.0835,
-                0.082,
-                0.0942,
-                0.1138,
-                0.1382,
-                0.165,
-                0.1722
+                0.1513,
+                0.0831,
+                0.0817,
+                0.0937,
+                0.1143,
+                0.1385,
+                0.1647,
+                0.1727
               ]
             }
           },
@@ -14314,20 +14434,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 60632,
-              "avg": 4.911,
-              "top4": 0.4257,
-              "win": 0.0623,
+              "games": 61113,
+              "avg": 4.916,
+              "top4": 0.424,
+              "win": 0.0625,
               "play": 0.0062,
               "places": [
-                0.0623,
-                0.1028,
-                0.1222,
-                0.1384,
-                0.1438,
-                0.1475,
-                0.1451,
-                0.1378
+                0.0625,
+                0.1021,
+                0.1204,
+                0.1389,
+                0.1445,
+                0.1482,
+                0.1456,
+                0.1377
               ]
             }
           },
@@ -14428,42 +14548,49 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 77506,
-              "avg": 4.985,
-              "top4": 0.4121,
-              "win": 0.1043,
-              "play": 0.0079,
+              "games": 77368,
+              "avg": 4.98,
+              "top4": 0.4132,
+              "win": 0.1045,
+              "play": 0.0078,
               "places": [
-                0.1043,
-                0.1013,
-                0.1009,
-                0.1057,
-                0.1137,
-                0.1269,
-                0.1557,
-                0.1916
+                0.1045,
+                0.1008,
+                0.1014,
+                0.1065,
+                0.1136,
+                0.1271,
+                0.1561,
+                0.19
               ]
             }
           },
           {
-            "title": "Jazz Bard",
+            "title": "Jazz Lucian",
             "style": "RR LV.7",
             "tier": "D",
             "url": "https://www.metatft.com/comps",
             "mainChampion": {
-              "apiName": "DA_Bard19",
-              "name": "Bard",
-              "cost": 3
+              "apiName": "DA_Lucian19",
+              "name": "Lucian",
+              "cost": 2
             },
-            "mainItem": {
-              "apiName": "DA_Mosher19_Emblem"
-            },
+            "mainItem": {},
             "mainAugment": {},
             "augments": [],
             "champions": [
               {
-                "apiName": "DA_Bard19",
-                "name": "Bard",
+                "apiName": "DA_Lucian19",
+                "name": "Lucian",
+                "cost": 2,
+                "stars": 3,
+                "build": [],
+                "items": [],
+                "artifacts": []
+              },
+              {
+                "apiName": "DA_Galio19",
+                "name": "Galio",
                 "cost": 3,
                 "stars": 3,
                 "build": [],
@@ -14471,19 +14598,8 @@
                 "artifacts": []
               },
               {
-                "apiName": "DA_Lucian19",
-                "name": "Lucian",
-                "cost": 2,
-                "stars": 3,
-                "build": [
-                  "DA_Mosher19_Emblem"
-                ],
-                "items": [],
-                "artifacts": []
-              },
-              {
-                "apiName": "DA_Galio19",
-                "name": "Galio",
+                "apiName": "DA_Bard19",
+                "name": "Bard",
                 "cost": 3,
                 "stars": 3,
                 "build": [],
@@ -14537,20 +14653,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 50271,
-              "avg": 5.147,
-              "top4": 0.3763,
-              "win": 0.0881,
+              "games": 50363,
+              "avg": 5.151,
+              "top4": 0.3753,
+              "win": 0.0876,
               "play": 0.0051,
               "places": [
-                0.0881,
-                0.0931,
+                0.0876,
+                0.093,
                 0.0919,
-                0.1032,
-                0.1197,
-                0.1409,
-                0.1642,
-                0.199
+                0.1028,
+                0.1204,
+                0.141,
+                0.1634,
+                0.1998
               ]
             }
           },
@@ -14637,20 +14753,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 45569,
-              "avg": 5.161,
-              "top4": 0.3714,
-              "win": 0.0641,
-              "play": 0.0046,
+              "games": 46052,
+              "avg": 5.176,
+              "top4": 0.3677,
+              "win": 0.0636,
+              "play": 0.0047,
               "places": [
-                0.0641,
-                0.0797,
-                0.1031,
-                0.1246,
-                0.1415,
-                0.1548,
-                0.1644,
-                0.168
+                0.0636,
+                0.0785,
+                0.1022,
+                0.1234,
+                0.1425,
+                0.1552,
+                0.1652,
+                0.1694
               ]
             }
           },
@@ -14733,20 +14849,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 50407,
-              "avg": 5.206,
-              "top4": 0.3714,
-              "win": 0.0733,
+              "games": 50614,
+              "avg": 5.214,
+              "top4": 0.3697,
+              "win": 0.0735,
               "play": 0.0051,
               "places": [
-                0.0733,
-                0.0937,
-                0.0991,
-                0.1053,
-                0.1177,
-                0.1409,
-                0.1667,
-                0.2033
+                0.0735,
+                0.0933,
+                0.0977,
+                0.1052,
+                0.1181,
+                0.1402,
+                0.1681,
+                0.2039
               ]
             }
           },
@@ -14842,20 +14958,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 67065,
-              "avg": 5.3,
-              "top4": 0.3469,
-              "win": 0.0756,
-              "play": 0.0068,
+              "games": 68251,
+              "avg": 5.301,
+              "top4": 0.3465,
+              "win": 0.0754,
+              "play": 0.0069,
               "places": [
-                0.0756,
-                0.0732,
-                0.0915,
-                0.1067,
-                0.1276,
-                0.1474,
-                0.1697,
-                0.2083
+                0.0754,
+                0.0738,
+                0.0909,
+                0.1064,
+                0.1278,
+                0.1476,
+                0.1701,
+                0.2081
               ]
             }
           },
@@ -14951,20 +15067,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 309641,
-              "avg": 5.327,
-              "top4": 0.3645,
-              "win": 0.1122,
-              "play": 0.0316,
+              "games": 309943,
+              "avg": 5.331,
+              "top4": 0.3642,
+              "win": 0.1119,
+              "play": 0.0313,
               "places": [
-                0.1122,
-                0.1137,
-                0.069,
+                0.1119,
+                0.1139,
+                0.0688,
                 0.0696,
-                0.0798,
-                0.1017,
-                0.1395,
-                0.3145
+                0.0797,
+                0.101,
+                0.1387,
+                0.3165
               ]
             }
           },
@@ -15054,20 +15170,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 54937,
-              "avg": 5.446,
-              "top4": 0.3142,
-              "win": 0.0793,
+              "games": 55331,
+              "avg": 5.447,
+              "top4": 0.3139,
+              "win": 0.0789,
               "play": 0.0056,
               "places": [
-                0.0793,
+                0.0789,
                 0.0573,
                 0.0752,
-                0.1023,
-                0.1316,
-                0.1494,
-                0.1755,
-                0.2293
+                0.1025,
+                0.132,
+                0.1504,
+                0.1745,
+                0.2292
               ]
             }
           },
@@ -15174,119 +15290,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 31046,
-              "avg": 5.493,
-              "top4": 0.3226,
-              "win": 0.0397,
-              "play": 0.0032,
+              "games": 30958,
+              "avg": 5.51,
+              "top4": 0.3192,
+              "win": 0.0389,
+              "play": 0.0031,
               "places": [
-                0.0397,
-                0.075,
-                0.0978,
-                0.11,
-                0.1281,
-                0.1477,
-                0.1696,
-                0.232
-              ]
-            }
-          },
-          {
-            "title": "Bodyguard Jax Leona",
-            "style": "RR LV.6",
-            "tier": "D",
-            "url": "https://www.metatft.com/comps",
-            "mainChampion": {
-              "apiName": "DA_Jax19",
-              "name": "Jax",
-              "cost": 2
-            },
-            "mainItem": {},
-            "mainAugment": {},
-            "augments": [],
-            "champions": [
-              {
-                "apiName": "DA_Jax19",
-                "name": "Jax",
-                "cost": 2,
-                "stars": 3,
-                "build": [],
-                "items": [],
-                "artifacts": []
-              }
-            ],
-            "board": [
-              {
-                "apiName": "DA_Kennen19",
-                "name": "Kennen",
-                "cost": 1,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Lillia19",
-                "name": "Lillia",
-                "cost": 1,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Jax19",
-                "name": "Jax",
-                "cost": 2,
-                "stars": 3
-              },
-              {
-                "apiName": "DA_Nasus19",
-                "name": "Nasus",
-                "cost": 2,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_KSante19",
-                "name": "K'Sante",
-                "cost": 3,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Leona19",
-                "name": "Leona",
-                "cost": 4,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Vi19",
-                "name": "Vi",
-                "cost": 5,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Vladimir19",
-                "name": "Vladimir",
-                "cost": 5,
-                "stars": 1
-              },
-              {
-                "apiName": "DA_Zeri19",
-                "name": "Zeri",
-                "cost": 5,
-                "stars": 1
-              }
-            ],
-            "altBuilds": [],
-            "stats": {
-              "games": 33211,
-              "avg": 5.504,
-              "top4": 0.3183,
-              "win": 0.0552,
-              "play": 0.0034,
-              "places": [
-                0.0552,
-                0.0714,
-                0.0871,
-                0.1045,
-                0.1249,
-                0.1429,
-                0.1665,
-                0.2473
+                0.0389,
+                0.0737,
+                0.0976,
+                0.1091,
+                0.1278,
+                0.149,
+                0.1701,
+                0.2339
               ]
             }
           }
@@ -15343,7 +15360,7 @@
               },
               {
                 "comp": 14,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Vayne19"
               },
               {
@@ -15358,36 +15375,41 @@
               },
               {
                 "comp": 23,
-                "tier": "B",
-                "holder": "DA_Draven19"
+                "tier": "A",
+                "holder": "DA_Graves19"
               },
               {
                 "comp": 24,
-                "tier": "B",
-                "holder": "DA_Yasuo19"
+                "tier": "C",
+                "holder": "DA_Draven19"
               },
               {
                 "comp": 25,
-                "tier": "S",
+                "tier": "A",
+                "holder": "DA_Yasuo19"
+              },
+              {
+                "comp": 26,
+                "tier": "B",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 27,
+                "comp": 28,
                 "tier": "S",
                 "holder": "DA_Lucian19"
               },
               {
-                "comp": 30,
+                "comp": 31,
                 "tier": "A",
                 "holder": "DA_Jhin19"
               },
               {
-                "comp": 31,
+                "comp": 32,
                 "tier": "B",
                 "holder": "DA_Zeri19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Senna19"
               }
@@ -15413,12 +15435,12 @@
                 "holder": "DA_Mel19"
               },
               {
-                "comp": 23,
+                "comp": 24,
                 "tier": "A",
                 "holder": "DA_Draven19"
               },
               {
-                "comp": 26,
+                "comp": 27,
                 "tier": "C",
                 "holder": "DA_Seraphine19_Indie"
               }
@@ -15439,12 +15461,7 @@
                 "holder": "DA_Viego19"
               },
               {
-                "comp": 18,
-                "tier": "C",
-                "holder": "DA_Renekton19"
-              },
-              {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Akali_TrueDamage19"
               }
@@ -15465,7 +15482,7 @@
                 "holder": "DA_Xayah19"
               },
               {
-                "comp": 24,
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Smeech19"
               }
@@ -15496,12 +15513,12 @@
                 "holder": "DA_Senna19"
               },
               {
-                "comp": 23,
+                "comp": 24,
                 "tier": "A",
                 "holder": "DA_Draven19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Senna19"
               }
@@ -15518,7 +15535,7 @@
               },
               {
                 "comp": 2,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Lulu19"
               },
               {
@@ -15537,11 +15554,6 @@
                 "holder": "DA_19_Ahri"
               },
               {
-                "comp": 16,
-                "tier": "S",
-                "holder": "DA_Annie19"
-              },
-              {
                 "comp": 19,
                 "tier": "S",
                 "holder": "DA_Vladimir19"
@@ -15550,11 +15562,6 @@
                 "comp": 20,
                 "tier": "S",
                 "holder": "DA_19_Ahri"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
               }
             ]
           },
@@ -15571,11 +15578,6 @@
                 "comp": 4,
                 "tier": "S",
                 "holder": "DA_Jax19"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
               }
             ]
           },
@@ -15587,11 +15589,6 @@
                 "comp": 0,
                 "tier": "A",
                 "holder": "DA_Qiyana19"
-              },
-              {
-                "comp": 8,
-                "tier": "C",
-                "holder": "DA_Viego19"
               }
             ]
           },
@@ -15626,7 +15623,7 @@
               },
               {
                 "comp": 22,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Xayah19"
               }
             ]
@@ -15651,14 +15648,9 @@
                 "holder": "DA_Jax19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "A",
                 "holder": "DA_Mordekaiser19"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
               }
             ]
           },
@@ -15673,7 +15665,7 @@
               },
               {
                 "comp": 5,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Ekko19"
               },
               {
@@ -15692,22 +15684,17 @@
                 "holder": "DA_Kaisa19"
               },
               {
-                "comp": 23,
+                "comp": 24,
                 "tier": "B",
                 "holder": "DA_Kaisa19"
               },
               {
-                "comp": 24,
-                "tier": "S",
-                "holder": "DA_Vi19"
-              },
-              {
-                "comp": 28,
+                "comp": 29,
                 "tier": "S",
                 "holder": "DA_Ekko19"
               },
               {
-                "comp": 30,
+                "comp": 31,
                 "tier": "S",
                 "holder": "DA_Thresh19"
               }
@@ -15724,7 +15711,7 @@
               },
               {
                 "comp": 2,
-                "tier": "B",
+                "tier": "C",
                 "holder": "DA_Ashe19"
               },
               {
@@ -15753,22 +15740,22 @@
                 "holder": "DA_Ziggs19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "A",
                 "holder": "DA_Kayle19"
               },
               {
-                "comp": 23,
+                "comp": 24,
                 "tier": "S",
                 "holder": "DA_Kaisa19"
               },
               {
-                "comp": 25,
+                "comp": 26,
                 "tier": "A",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 31,
+                "comp": 32,
                 "tier": "B",
                 "holder": "DA_TwistedFate19"
               }
@@ -15800,6 +15787,11 @@
               },
               {
                 "comp": 23,
+                "tier": "S",
+                "holder": "DA_Graves19"
+              },
+              {
+                "comp": 24,
                 "tier": "S",
                 "holder": "DA_Kaisa19"
               }
@@ -15855,24 +15847,19 @@
                 "holder": "DA_Amumu19"
               },
               {
-                "comp": 14,
-                "tier": "C",
-                "holder": "DA_Yorick19"
-              },
-              {
                 "comp": 15,
                 "tier": "C",
                 "holder": "DA_Kobuko19"
               },
               {
                 "comp": 16,
-                "tier": "C",
-                "holder": "DA_Tibbers19"
+                "tier": "A",
+                "holder": "DA_Yorick19"
               },
               {
                 "comp": 17,
-                "tier": "A",
-                "holder": "DA_Yorick19"
+                "tier": "B",
+                "holder": "DA_Tibbers19"
               },
               {
                 "comp": 19,
@@ -15881,7 +15868,7 @@
               },
               {
                 "comp": 21,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Leona19"
               },
               {
@@ -15891,26 +15878,31 @@
               },
               {
                 "comp": 23,
-                "tier": "S",
+                "tier": "A",
+                "holder": "DA_Zac19"
+              },
+              {
+                "comp": 24,
+                "tier": "A",
                 "holder": "DA_Braum19"
               },
               {
-                "comp": 26,
+                "comp": 27,
                 "tier": "B",
                 "holder": "DA_Gragas19"
               },
               {
-                "comp": 28,
+                "comp": 29,
                 "tier": "S",
                 "holder": "DA_Ekko19"
               },
               {
-                "comp": 30,
-                "tier": "A",
+                "comp": 31,
+                "tier": "S",
                 "holder": "DA_Thresh19"
               },
               {
-                "comp": 33,
+                "comp": 34,
                 "tier": "S",
                 "holder": "DA_Annie19"
               }
@@ -15951,12 +15943,17 @@
                 "holder": "DA_Ziggs19"
               },
               {
-                "comp": 17,
-                "tier": "C",
+                "comp": 16,
+                "tier": "B",
                 "holder": "DA_Kayle19"
               },
               {
-                "comp": 23,
+                "comp": 18,
+                "tier": "C",
+                "holder": "DA_Ashe19"
+              },
+              {
+                "comp": 24,
                 "tier": "S",
                 "holder": "DA_Kaisa19"
               }
@@ -15978,7 +15975,7 @@
               },
               {
                 "comp": 9,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_Braum19"
               },
               {
@@ -16004,12 +16001,12 @@
               {
                 "comp": 16,
                 "tier": "S",
-                "holder": "DA_Tibbers19"
+                "holder": "DA_Yorick19"
               },
               {
                 "comp": 17,
                 "tier": "S",
-                "holder": "DA_Yorick19"
+                "holder": "DA_Tibbers19"
               },
               {
                 "comp": 20,
@@ -16018,41 +16015,46 @@
               },
               {
                 "comp": 22,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_Wukong19"
               },
               {
                 "comp": 23,
                 "tier": "S",
-                "holder": "DA_Braum19"
+                "holder": "DA_Zac19"
               },
               {
                 "comp": 24,
                 "tier": "S",
-                "holder": "DA_Vi19"
+                "holder": "DA_Braum19"
               },
               {
                 "comp": 25,
                 "tier": "S",
-                "holder": "DA_Pyke19"
+                "holder": "DA_Vi19"
               },
               {
-                "comp": 28,
+                "comp": 26,
                 "tier": "S",
-                "holder": "DA_Ekko19"
+                "holder": "DA_Pyke19"
               },
               {
                 "comp": 29,
                 "tier": "S",
-                "holder": "DA_Amumu19"
+                "holder": "DA_Ekko19"
               },
               {
                 "comp": 30,
                 "tier": "A",
-                "holder": "DA_Garen19"
+                "holder": "DA_Amumu19"
               },
               {
                 "comp": 31,
+                "tier": "S",
+                "holder": "DA_Nasus19"
+              },
+              {
+                "comp": 32,
                 "tier": "S",
                 "holder": "DA_DrMundo19"
               }
@@ -16084,6 +16086,11 @@
               },
               {
                 "comp": 23,
+                "tier": "B",
+                "holder": "DA_Graves19"
+              },
+              {
+                "comp": 24,
                 "tier": "S",
                 "holder": "DA_Kaisa19"
               }
@@ -16120,7 +16127,7 @@
               },
               {
                 "comp": 11,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Draven19"
               },
               {
@@ -16139,7 +16146,7 @@
                 "holder": "DA_Xayah19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Senna19"
               }
@@ -16161,37 +16168,37 @@
               },
               {
                 "comp": 7,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Kayle19"
               },
               {
                 "comp": 9,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Jinx19"
               },
               {
                 "comp": 11,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Kaisa19"
               },
               {
                 "comp": 14,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
               {
-                "comp": 23,
+                "comp": 24,
                 "tier": "A",
                 "holder": "DA_Kaisa19"
               },
               {
-                "comp": 25,
-                "tier": "C",
+                "comp": 26,
+                "tier": "B",
                 "holder": "DA_Vayne19"
               }
             ]
@@ -16212,8 +16219,13 @@
               },
               {
                 "comp": 18,
-                "tier": "C",
-                "holder": "DA_Jax19"
+                "tier": "A",
+                "holder": "DA_Galio19"
+              },
+              {
+                "comp": 23,
+                "tier": "B",
+                "holder": "DA_Vladimir19"
               }
             ]
           },
@@ -16259,10 +16271,10 @@
               {
                 "comp": 15,
                 "tier": "S",
-                "holder": "DA_Lulu19"
+                "holder": "DA_Tristana19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
@@ -16273,31 +16285,36 @@
               },
               {
                 "comp": 23,
-                "tier": "S",
-                "holder": "DA_Kaisa19"
+                "tier": "B",
+                "holder": "DA_Graves19"
               },
               {
                 "comp": 24,
                 "tier": "S",
-                "holder": "DA_Smeech19"
+                "holder": "DA_Kaisa19"
               },
               {
                 "comp": 25,
                 "tier": "S",
+                "holder": "DA_Smeech19"
+              },
+              {
+                "comp": 26,
+                "tier": "S",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 27,
-                "tier": "B",
+                "comp": 28,
+                "tier": "A",
                 "holder": "DA_Lucian19"
               },
               {
-                "comp": 29,
+                "comp": 30,
                 "tier": "A",
                 "holder": "DA_Mel19"
               },
               {
-                "comp": 31,
+                "comp": 32,
                 "tier": "S",
                 "holder": "DA_Vi19"
               }
@@ -16321,6 +16338,11 @@
                 "comp": 13,
                 "tier": "S",
                 "holder": "DA_Senna19"
+              },
+              {
+                "comp": 22,
+                "tier": "C",
+                "holder": "DA_Xayah19"
               }
             ]
           },
@@ -16334,6 +16356,11 @@
                 "holder": "DA_Annie19"
               },
               {
+                "comp": 5,
+                "tier": "C",
+                "holder": "DA_Amumu19"
+              },
+              {
                 "comp": 6,
                 "tier": "A",
                 "holder": "DA_Thresh19"
@@ -16345,8 +16372,13 @@
               },
               {
                 "comp": 15,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Kobuko19"
+              },
+              {
+                "comp": 31,
+                "tier": "C",
+                "holder": "DA_Thresh19"
               }
             ]
           },
@@ -16367,11 +16399,6 @@
               {
                 "comp": 12,
                 "tier": "S",
-                "holder": "DA_19_Ahri"
-              },
-              {
-                "comp": 20,
-                "tier": "A",
                 "holder": "DA_19_Ahri"
               }
             ]
@@ -16402,14 +16429,14 @@
                 "holder": "DA_Nidalee19"
               },
               {
-                "comp": 7,
-                "tier": "C",
-                "holder": "DA_Locke19"
-              },
-              {
                 "comp": 14,
                 "tier": "S",
                 "holder": "DA_Vayne19"
+              },
+              {
+                "comp": 16,
+                "tier": "C",
+                "holder": "DA_Locke19"
               }
             ]
           },
@@ -16458,7 +16485,7 @@
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
@@ -16478,27 +16505,27 @@
                 "holder": "DA_Xayah19"
               },
               {
-                "comp": 24,
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Vi19"
               },
               {
-                "comp": 25,
+                "comp": 26,
                 "tier": "S",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 30,
-                "tier": "B",
+                "comp": 31,
+                "tier": "C",
                 "holder": "DA_Jhin19"
               },
               {
-                "comp": 31,
+                "comp": 32,
                 "tier": "S",
                 "holder": "DA_Vi19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Akali_TrueDamage19"
               }
@@ -16529,9 +16556,9 @@
                 "holder": "DA_Leona19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
-                "holder": "DA_Yorick19"
+                "holder": "DA_Mordekaiser19"
               },
               {
                 "comp": 19,
@@ -16544,13 +16571,18 @@
                 "holder": "DA_Nunu19"
               },
               {
-                "comp": 24,
+                "comp": 23,
                 "tier": "S",
                 "holder": "DA_Nunu19"
               },
               {
-                "comp": 30,
+                "comp": 25,
                 "tier": "S",
+                "holder": "DA_Nunu19"
+              },
+              {
+                "comp": 31,
+                "tier": "A",
                 "holder": "DA_Thresh19"
               }
             ]
@@ -16565,7 +16597,7 @@
                 "holder": "DA_Mordekaiser19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "C",
                 "holder": "DA_Mordekaiser19"
               }
@@ -16601,7 +16633,7 @@
                 "holder": "DA_Amumu19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
@@ -16612,44 +16644,33 @@
               },
               {
                 "comp": 23,
-                "tier": "S",
-                "holder": "DA_Illaoi19"
+                "tier": "B",
+                "holder": "DA_Graves19"
               },
               {
                 "comp": 24,
                 "tier": "S",
-                "holder": "DA_Smeech19"
+                "holder": "DA_Illaoi19"
               },
               {
                 "comp": 25,
                 "tier": "S",
-                "holder": "DA_Swain19"
+                "holder": "DA_Smeech19"
               },
               {
                 "comp": 26,
                 "tier": "S",
+                "holder": "DA_Swain19"
+              },
+              {
+                "comp": 27,
+                "tier": "A",
                 "holder": "DA_Lillia19"
               },
               {
-                "comp": 31,
+                "comp": 32,
                 "tier": "S",
                 "holder": "DA_Smeech19"
-              }
-            ]
-          },
-          "DA_Artifact_Mittens": {
-            "type": "artifact",
-            "name": "Mittens",
-            "comps": [
-              {
-                "comp": 3,
-                "tier": "A",
-                "holder": "DA_Mordekaiser19"
-              },
-              {
-                "comp": 17,
-                "tier": "S",
-                "holder": "DA_Mordekaiser19"
               }
             ]
           },
@@ -16659,7 +16680,7 @@
             "comps": [
               {
                 "comp": 3,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
               {
@@ -16669,18 +16690,29 @@
               },
               {
                 "comp": 7,
-                "tier": "B",
+                "tier": "C",
                 "holder": "DA_Kayle19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "A",
+                "holder": "DA_Mordekaiser19"
+              }
+            ]
+          },
+          "DA_Artifact_Mittens": {
+            "type": "artifact",
+            "name": "Mittens",
+            "comps": [
+              {
+                "comp": 3,
+                "tier": "S",
                 "holder": "DA_Mordekaiser19"
               },
               {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
+                "comp": 16,
+                "tier": "A",
+                "holder": "DA_Mordekaiser19"
               }
             ]
           },
@@ -16690,12 +16722,7 @@
             "comps": [
               {
                 "comp": 3,
-                "tier": "C",
-                "holder": "DA_Mordekaiser19"
-              },
-              {
-                "comp": 17,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Mordekaiser19"
               }
             ]
@@ -16721,17 +16748,17 @@
               },
               {
                 "comp": 20,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Mel19"
               },
               {
-                "comp": 26,
+                "comp": 27,
                 "tier": "S",
                 "holder": "DA_Seraphine19_Indie"
               },
               {
-                "comp": 33,
-                "tier": "B",
+                "comp": 34,
+                "tier": "C",
                 "holder": "DA_Seraphine19_Indie"
               }
             ]
@@ -16744,11 +16771,6 @@
                 "comp": 4,
                 "tier": "A",
                 "holder": "DA_Jax19"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
               }
             ]
           },
@@ -16758,12 +16780,7 @@
             "comps": [
               {
                 "comp": 4,
-                "tier": "A",
-                "holder": "DA_Jax19"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
+                "tier": "B",
                 "holder": "DA_Jax19"
               }
             ]
@@ -16798,14 +16815,9 @@
                 "holder": "DA_Xayah19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Senna19"
-              },
-              {
-                "comp": 34,
-                "tier": "S",
-                "holder": "DA_Jax19"
               }
             ]
           },
@@ -16831,17 +16843,17 @@
               },
               {
                 "comp": 5,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_Malzahar19"
               },
               {
                 "comp": 12,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_19_Ahri"
               },
               {
-                "comp": 16,
-                "tier": "C",
+                "comp": 17,
+                "tier": "B",
                 "holder": "DA_Annie19"
               }
             ]
@@ -16871,17 +16883,17 @@
                 "holder": "DA_Yuumi19"
               },
               {
-                "comp": 24,
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Nunu19"
               },
               {
-                "comp": 26,
+                "comp": 27,
                 "tier": "B",
                 "holder": "DA_Gragas19"
               },
               {
-                "comp": 28,
+                "comp": 29,
                 "tier": "S",
                 "holder": "DA_BaronNashor19"
               }
@@ -16898,12 +16910,12 @@
               },
               {
                 "comp": 8,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Amumu19"
               },
               {
                 "comp": 11,
-                "tier": "B",
+                "tier": "A",
                 "holder": "DA_Amumu19"
               },
               {
@@ -16912,7 +16924,7 @@
                 "holder": "DA_Amumu19"
               },
               {
-                "comp": 29,
+                "comp": 30,
                 "tier": "S",
                 "holder": "DA_Amumu19"
               }
@@ -16938,7 +16950,7 @@
                 "holder": "DA_Mel19"
               },
               {
-                "comp": 24,
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Nunu19"
               }
@@ -16955,7 +16967,7 @@
               },
               {
                 "comp": 7,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Kayle19"
               },
               {
@@ -16964,23 +16976,23 @@
                 "holder": "DA_19_Ahri"
               },
               {
-                "comp": 16,
+                "comp": 17,
                 "tier": "C",
                 "holder": "DA_Annie19"
               },
               {
-                "comp": 28,
-                "tier": "S",
+                "comp": 29,
+                "tier": "A",
                 "holder": "DA_Malzahar19"
               },
               {
-                "comp": 29,
+                "comp": 30,
                 "tier": "S",
                 "holder": "DA_Bard19"
               },
               {
-                "comp": 33,
-                "tier": "B",
+                "comp": 34,
+                "tier": "A",
                 "holder": "DA_Karthus19"
               }
             ]
@@ -17005,7 +17017,7 @@
                 "holder": "DA_19_Ahri"
               },
               {
-                "comp": 16,
+                "comp": 17,
                 "tier": "A",
                 "holder": "DA_Annie19"
               },
@@ -17015,22 +17027,22 @@
                 "holder": "DA_Vladimir19"
               },
               {
-                "comp": 28,
-                "tier": "A",
+                "comp": 29,
+                "tier": "S",
                 "holder": "DA_Malzahar19"
               },
               {
-                "comp": 29,
+                "comp": 30,
                 "tier": "S",
                 "holder": "DA_Bard19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Akali_TrueDamage19"
               },
               {
-                "comp": 33,
+                "comp": 34,
                 "tier": "S",
                 "holder": "DA_Karthus19"
               }
@@ -17069,13 +17081,18 @@
               },
               {
                 "comp": 7,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Smeech19"
               },
               {
                 "comp": 9,
                 "tier": "A",
                 "holder": "DA_Smeech19"
+              },
+              {
+                "comp": 10,
+                "tier": "C",
+                "holder": "DA_Graves19"
               },
               {
                 "comp": 12,
@@ -17098,17 +17115,17 @@
                 "holder": "DA_LeeSin19"
               },
               {
-                "comp": 24,
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Yasuo19"
               },
               {
-                "comp": 25,
+                "comp": 26,
                 "tier": "B",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "A",
                 "holder": "DA_Yasuo19"
               }
@@ -17130,17 +17147,17 @@
               },
               {
                 "comp": 9,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Yuumi19"
               },
               {
-                "comp": 27,
+                "comp": 28,
                 "tier": "A",
                 "holder": "DA_Swain19"
               },
               {
-                "comp": 29,
-                "tier": "C",
+                "comp": 30,
+                "tier": "B",
                 "holder": "DA_Mel19"
               }
             ]
@@ -17157,11 +17174,11 @@
               {
                 "comp": 13,
                 "tier": "S",
-                "holder": "DA_Ekko19"
+                "holder": "DA_Amumu19"
               },
               {
-                "comp": 16,
-                "tier": "B",
+                "comp": 17,
+                "tier": "A",
                 "holder": "DA_Shyvana19"
               },
               {
@@ -17171,38 +17188,43 @@
               },
               {
                 "comp": 23,
-                "tier": "A",
-                "holder": "DA_Braum19"
+                "tier": "S",
+                "holder": "DA_Zac19"
               },
               {
                 "comp": 24,
+                "tier": "S",
+                "holder": "DA_Braum19"
+              },
+              {
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Vi19"
               },
               {
                 "comp": 26,
+                "tier": "C",
+                "holder": "DA_Swain19"
+              },
+              {
+                "comp": 27,
                 "tier": "S",
                 "holder": "DA_Gragas19"
               },
               {
                 "comp": 29,
-                "tier": "A",
-                "holder": "DA_Galio19"
+                "tier": "C",
+                "holder": "DA_Ekko19"
               },
               {
-                "comp": 30,
+                "comp": 31,
                 "tier": "S",
                 "holder": "DA_Thresh19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "A",
                 "holder": "DA_Ekko19"
-              },
-              {
-                "comp": 34,
-                "tier": "C",
-                "holder": "DA_Vi19"
               }
             ]
           },
@@ -17212,12 +17234,12 @@
             "comps": [
               {
                 "comp": 6,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Thresh19"
               },
               {
                 "comp": 15,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_Kobuko19"
               }
             ]
@@ -17233,11 +17255,11 @@
               },
               {
                 "comp": 14,
-                "tier": "A",
+                "tier": "B",
                 "holder": "DA_TwistedFate19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "S",
                 "holder": "DA_Kayle19"
               },
@@ -17247,7 +17269,7 @@
                 "holder": "DA_Smeech19"
               },
               {
-                "comp": 25,
+                "comp": 26,
                 "tier": "B",
                 "holder": "DA_TwistedFate19"
               }
@@ -17268,7 +17290,7 @@
                 "holder": "DA_Ziggs19"
               },
               {
-                "comp": 17,
+                "comp": 16,
                 "tier": "A",
                 "holder": "DA_Kayle19"
               }
@@ -17292,6 +17314,11 @@
                 "comp": 21,
                 "tier": "A",
                 "holder": "DA_Leona19"
+              },
+              {
+                "comp": 25,
+                "tier": "S",
+                "holder": "DA_Vi19"
               }
             ]
           },
@@ -17301,7 +17328,7 @@
             "comps": [
               {
                 "comp": 8,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Briar19"
               }
             ]
@@ -17327,26 +17354,31 @@
               },
               {
                 "comp": 23,
-                "tier": "S",
-                "holder": "DA_Draven19"
+                "tier": "A",
+                "holder": "DA_Taliyah19"
               },
               {
                 "comp": 24,
+                "tier": "A",
+                "holder": "DA_Draven19"
+              },
+              {
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Yasuo19"
               },
               {
-                "comp": 25,
+                "comp": 26,
                 "tier": "B",
                 "holder": "DA_Vayne19"
               },
               {
-                "comp": 26,
+                "comp": 27,
                 "tier": "S",
                 "holder": "DA_AkaliKDA19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "C",
                 "holder": "DA_Yasuo19"
               }
@@ -17367,24 +17399,19 @@
                 "holder": "DA_Taliyah19"
               },
               {
-                "comp": 14,
-                "tier": "B",
-                "holder": "DA_Locke19"
-              },
-              {
                 "comp": 15,
                 "tier": "S",
                 "holder": "DA_Lulu19"
               },
               {
                 "comp": 16,
-                "tier": "S",
-                "holder": "DA_Gwen19"
+                "tier": "B",
+                "holder": "DA_Kayle19"
               },
               {
                 "comp": 17,
-                "tier": "B",
-                "holder": "DA_Kayle19"
+                "tier": "S",
+                "holder": "DA_Gwen19"
               },
               {
                 "comp": 19,
@@ -17393,31 +17420,31 @@
               },
               {
                 "comp": 21,
-                "tier": "C",
+                "tier": "B",
                 "holder": "DA_Alune19"
               },
               {
-                "comp": 24,
+                "comp": 23,
+                "tier": "C",
+                "holder": "DA_Taliyah19"
+              },
+              {
+                "comp": 25,
                 "tier": "S",
                 "holder": "DA_Nunu19"
               },
               {
-                "comp": 25,
-                "tier": "A",
+                "comp": 26,
+                "tier": "B",
                 "holder": "DA_Locke19"
               },
               {
-                "comp": 27,
+                "comp": 28,
                 "tier": "S",
                 "holder": "DA_Bard19"
               },
               {
-                "comp": 28,
-                "tier": "C",
-                "holder": "DA_Malzahar19"
-              },
-              {
-                "comp": 29,
+                "comp": 30,
                 "tier": "C",
                 "holder": "DA_Bard19"
               }
@@ -17429,7 +17456,7 @@
             "comps": [
               {
                 "comp": 9,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Shyvana19"
               }
             ]
@@ -17449,7 +17476,7 @@
                 "holder": "DA_Senna19"
               },
               {
-                "comp": 16,
+                "comp": 17,
                 "tier": "S",
                 "holder": "DA_Annie19"
               },
@@ -17473,6 +17500,11 @@
                 "comp": 15,
                 "tier": "C",
                 "holder": "DA_Kobuko19"
+              },
+              {
+                "comp": 31,
+                "tier": "S",
+                "holder": "DA_Thresh19"
               }
             ]
           },
@@ -17491,7 +17523,7 @@
                 "holder": "DA_Renekton19"
               },
               {
-                "comp": 32,
+                "comp": 33,
                 "tier": "S",
                 "holder": "DA_Yasuo19"
               }
@@ -17503,7 +17535,7 @@
             "comps": [
               {
                 "comp": 18,
-                "tier": "S",
+                "tier": "C",
                 "holder": "DA_Renekton19"
               }
             ]
@@ -17513,7 +17545,7 @@
             "name": "Luden's Tempest",
             "comps": [
               {
-                "comp": 33,
+                "comp": 34,
                 "tier": "S",
                 "holder": "DA_Karthus19"
               }
@@ -17525,7 +17557,7 @@
         "id": "tactics",
         "name": "Tactics Tools",
         "url": "https://tactics.tools/team-compositions",
-        "updatedAt": "2027-01-01T05:08:45Z",
+        "updatedAt": "2027-01-01T11:10:55Z",
         "stats": true,
         "comps": [
           {
@@ -17620,20 +17652,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 21524,
-              "avg": 3.96,
-              "top4": 0.611,
-              "win": 0.1461,
-              "play": 0.0651,
+              "games": 16241,
+              "avg": 3.955,
+              "top4": 0.6124,
+              "win": 0.1425,
+              "play": 0.0648,
               "places": [
-                0.1461,
-                0.1765,
-                0.1538,
-                0.1347,
-                0.1156,
-                0.1061,
-                0.0916,
-                0.0756
+                0.1425,
+                0.1792,
+                0.1571,
+                0.1336,
+                0.1169,
+                0.1054,
+                0.0906,
+                0.0747
               ]
             }
           },
@@ -17712,20 +17744,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 21627,
-              "avg": 4.123,
-              "top4": 0.5598,
-              "win": 0.1735,
-              "play": 0.0654,
+              "games": 16178,
+              "avg": 4.093,
+              "top4": 0.5673,
+              "win": 0.1762,
+              "play": 0.0645,
               "places": [
-                0.1735,
-                0.1562,
-                0.1205,
+                0.1762,
+                0.155,
+                0.1252,
+                0.1108,
                 0.1095,
-                0.1103,
-                0.1174,
-                0.1184,
-                0.0941
+                0.1155,
+                0.1147,
+                0.093
               ]
             }
           },
@@ -17820,20 +17852,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 4776,
-              "avg": 4.218,
-              "top4": 0.5477,
-              "win": 0.1493,
-              "play": 0.0144,
+              "games": 3480,
+              "avg": 4.164,
+              "top4": 0.5586,
+              "win": 0.154,
+              "play": 0.0139,
               "places": [
-                0.1493,
-                0.1212,
-                0.1369,
-                0.1403,
-                0.1334,
-                0.1277,
-                0.108,
-                0.0831
+                0.154,
+                0.1273,
+                0.1371,
+                0.1402,
+                0.1325,
+                0.1247,
+                0.1009,
+                0.0833
               ]
             }
           },
@@ -17953,20 +17985,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 20827,
-              "avg": 4.301,
-              "top4": 0.5325,
-              "win": 0.1803,
-              "play": 0.063,
+              "games": 15681,
+              "avg": 4.333,
+              "top4": 0.5283,
+              "win": 0.1779,
+              "play": 0.0626,
               "places": [
-                0.1803,
-                0.131,
-                0.1164,
-                0.1047,
-                0.1032,
-                0.1119,
-                0.1162,
-                0.1362
+                0.1779,
+                0.1321,
+                0.1147,
+                0.1036,
+                0.1013,
+                0.1102,
+                0.1175,
+                0.1427
               ]
             }
           },
@@ -18053,20 +18085,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 1976,
-              "avg": 4.384,
-              "top4": 0.5071,
-              "win": 0.1468,
-              "play": 0.006,
+              "games": 1490,
+              "avg": 4.38,
+              "top4": 0.5094,
+              "win": 0.1477,
+              "play": 0.0059,
               "places": [
-                0.1468,
-                0.1285,
-                0.1083,
-                0.1235,
-                0.1306,
-                0.1301,
-                0.1306,
-                0.1017
+                0.1477,
+                0.1208,
+                0.1148,
+                0.1262,
+                0.1295,
+                0.1315,
+                0.1315,
+                0.098
               ]
             }
           },
@@ -18158,20 +18190,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 1593,
-              "avg": 4.465,
-              "top4": 0.511,
-              "win": 0.1055,
-              "play": 0.0048,
+              "games": 1137,
+              "avg": 4.426,
+              "top4": 0.5198,
+              "win": 0.1099,
+              "play": 0.0045,
               "places": [
-                0.1055,
-                0.1318,
-                0.1325,
-                0.1412,
-                0.1325,
-                0.1268,
-                0.1274,
-                0.1023
+                0.1099,
+                0.1372,
+                0.1284,
+                0.1442,
+                0.1328,
+                0.1196,
+                0.1249,
+                0.1029
               ]
             }
           },
@@ -18267,25 +18299,25 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 4151,
-              "avg": 4.513,
-              "top4": 0.4996,
-              "win": 0.1515,
-              "play": 0.0126,
+              "games": 3026,
+              "avg": 4.54,
+              "top4": 0.4983,
+              "win": 0.1421,
+              "play": 0.0121,
               "places": [
-                0.1515,
-                0.118,
-                0.1111,
-                0.119,
-                0.107,
-                0.1137,
-                0.1383,
-                0.1414
+                0.1421,
+                0.1153,
+                0.1173,
+                0.1236,
+                0.1087,
+                0.1167,
+                0.1332,
+                0.1431
               ]
             }
           },
           {
-            "title": "Pentakill Mordekaiser",
+            "title": "Choreographer Mordekaiser",
             "style": "Fast 9",
             "tier": "B",
             "url": "https://tactics.tools/team-compositions",
@@ -18366,20 +18398,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 4733,
-              "avg": 4.598,
-              "top4": 0.4731,
-              "win": 0.1209,
-              "play": 0.0143,
+              "games": 3529,
+              "avg": 4.6,
+              "top4": 0.4693,
+              "win": 0.1182,
+              "play": 0.0141,
               "places": [
-                0.1209,
-                0.1118,
+                0.1182,
                 0.1145,
-                0.1259,
-                0.1323,
-                0.1327,
-                0.1466,
-                0.1154
+                0.1116,
+                0.125,
+                0.1397,
+                0.1335,
+                0.1417,
+                0.1159
               ]
             }
           },
@@ -18480,27 +18512,27 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 3586,
-              "avg": 4.616,
-              "top4": 0.4972,
-              "win": 0.0516,
-              "play": 0.0108,
+              "games": 2541,
+              "avg": 4.649,
+              "top4": 0.4852,
+              "win": 0.0472,
+              "play": 0.0101,
               "places": [
-                0.0516,
-                0.1283,
-                0.1573,
-                0.1601,
-                0.1456,
-                0.1322,
-                0.1258,
-                0.0993
+                0.0472,
+                0.1307,
+                0.159,
+                0.1484,
+                0.1488,
+                0.1377,
+                0.1259,
+                0.1023
               ]
             }
           },
           {
             "title": "Heartsteel Aphelios",
             "style": "Fast 9",
-            "tier": "C",
+            "tier": "B",
             "url": "https://tactics.tools/team-compositions",
             "mainChampion": {
               "apiName": "DA_Aphelios19",
@@ -18579,25 +18611,25 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 13020,
-              "avg": 4.758,
-              "top4": 0.4486,
+              "games": 9535,
+              "avg": 4.746,
+              "top4": 0.4532,
               "win": 0.0885,
-              "play": 0.0394,
+              "play": 0.038,
               "places": [
                 0.0885,
-                0.1039,
-                0.1227,
-                0.1336,
-                0.14,
-                0.146,
-                0.1396,
-                0.1258
+                0.1021,
+                0.1232,
+                0.1393,
+                0.1398,
+                0.1459,
+                0.1367,
+                0.1245
               ]
             }
           },
           {
-            "title": "Beach Pop Graves",
+            "title": "Beach Pop Yuumi",
             "style": "Fast 8",
             "tier": "D",
             "url": "https://tactics.tools/team-compositions",
@@ -18676,20 +18708,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 1400,
-              "avg": 5.069,
-              "top4": 0.3936,
-              "win": 0.0557,
-              "play": 0.0042,
+              "games": 994,
+              "avg": 5.149,
+              "top4": 0.3863,
+              "win": 0.0503,
+              "play": 0.004,
               "places": [
-                0.0557,
-                0.0829,
-                0.1171,
-                0.1379,
-                0.1386,
-                0.1657,
-                0.1593,
-                0.1429
+                0.0503,
+                0.0734,
+                0.1147,
+                0.1479,
+                0.1308,
+                0.171,
+                0.159,
+                0.1529
               ]
             }
           },
@@ -18805,20 +18837,20 @@
             ],
             "altBuilds": [],
             "stats": {
-              "games": 2049,
-              "avg": 5.152,
-              "top4": 0.3704,
-              "win": 0.0756,
-              "play": 0.0062,
+              "games": 1407,
+              "avg": 5.168,
+              "top4": 0.376,
+              "win": 0.0682,
+              "play": 0.0056,
               "places": [
-                0.0756,
-                0.062,
-                0.0961,
-                0.1367,
-                0.142,
-                0.1669,
-                0.1591,
-                0.1615
+                0.0682,
+                0.0633,
+                0.0988,
+                0.1457,
+                0.1315,
+                0.1741,
+                0.1549,
+                0.1635
               ]
             }
           }
@@ -18835,18 +18867,13 @@
               },
               {
                 "comp": 1,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Draven19"
               },
               {
                 "comp": 2,
                 "tier": "A",
                 "holder": "DA_Xayah19"
-              },
-              {
-                "comp": 5,
-                "tier": "S",
-                "holder": "DA_Viego19"
               },
               {
                 "comp": 6,
@@ -18908,17 +18935,6 @@
               }
             ]
           },
-          "DA_Artifact_Fishbones": {
-            "type": "artifact",
-            "name": "Fishbones",
-            "comps": [
-              {
-                "comp": 0,
-                "tier": "S",
-                "holder": "DA_Qiyana19"
-              }
-            ]
-          },
           "DA_EdgeOfNightRadiant": {
             "type": "radiant",
             "name": "Radiant Edge of Night",
@@ -18926,6 +18942,17 @@
               {
                 "comp": 0,
                 "tier": "A",
+                "holder": "DA_Qiyana19"
+              }
+            ]
+          },
+          "DA_Artifact_Fishbones": {
+            "type": "artifact",
+            "name": "Fishbones",
+            "comps": [
+              {
+                "comp": 0,
+                "tier": "S",
                 "holder": "DA_Qiyana19"
               }
             ]
@@ -18946,22 +18973,6 @@
               }
             ]
           },
-          "DA_Artifact_Dawncore": {
-            "type": "artifact",
-            "name": "Dawncore",
-            "comps": [
-              {
-                "comp": 0,
-                "tier": "A",
-                "holder": "DA_Evelynn19"
-              },
-              {
-                "comp": 3,
-                "tier": "S",
-                "holder": "DA_Jax19"
-              }
-            ]
-          },
           "DA_Artifact_LichBane": {
             "type": "artifact",
             "name": "Lich Bane",
@@ -18978,19 +18989,19 @@
               }
             ]
           },
-          "DA_TrueDamage19_Emblem": {
-            "type": "emblem",
-            "name": "True Damage Emblem",
+          "DA_Artifact_Dawncore": {
+            "type": "artifact",
+            "name": "Dawncore",
             "comps": [
               {
                 "comp": 0,
-                "tier": "S",
+                "tier": "A",
                 "holder": "DA_Evelynn19"
               },
               {
-                "comp": 6,
+                "comp": 3,
                 "tier": "S",
-                "holder": "DA_MissFortune19"
+                "holder": "DA_Jax19"
               }
             ]
           },
@@ -19007,11 +19018,22 @@
                 "comp": 3,
                 "tier": "A",
                 "holder": "DA_Jax19"
+              }
+            ]
+          },
+          "DA_TrueDamage19_Emblem": {
+            "type": "emblem",
+            "name": "True Damage Emblem",
+            "comps": [
+              {
+                "comp": 0,
+                "tier": "S",
+                "holder": "DA_Evelynn19"
               },
               {
-                "comp": 7,
-                "tier": "S",
-                "holder": "DA_Mordekaiser19"
+                "comp": 6,
+                "tier": "A",
+                "holder": "DA_MissFortune19"
               }
             ]
           },
@@ -19064,6 +19086,17 @@
               }
             ]
           },
+          "DA_Artifact_NavoriFlickerblade": {
+            "type": "artifact",
+            "name": "Flickerblades",
+            "comps": [
+              {
+                "comp": 1,
+                "tier": "A",
+                "holder": null
+              }
+            ]
+          },
           "DA_Artifact_HellfireHatchet": {
             "type": "artifact",
             "name": "Hellfire Hatchet",
@@ -19075,22 +19108,6 @@
               }
             ]
           },
-          "DA_Artifact_NavoriFlickerblade": {
-            "type": "artifact",
-            "name": "Flickerblades",
-            "comps": [
-              {
-                "comp": 1,
-                "tier": "A",
-                "holder": null
-              },
-              {
-                "comp": 9,
-                "tier": "C",
-                "holder": "DA_Aphelios19"
-              }
-            ]
-          },
           "DA_GuinsoosRagebladeRadiant": {
             "type": "radiant",
             "name": "Radiant Guinsoo's Rageblade",
@@ -19099,11 +19116,6 @@
                 "comp": 1,
                 "tier": "A",
                 "holder": null
-              },
-              {
-                "comp": 7,
-                "tier": "S",
-                "holder": "DA_Mordekaiser19"
               },
               {
                 "comp": 9,
@@ -19160,30 +19172,41 @@
               }
             ]
           },
-          "DA_Artifact_TheIndomitable": {
-            "type": "artifact",
-            "name": "The Indomitable",
-            "comps": [
-              {
-                "comp": 1,
-                "tier": "C",
-                "holder": "DA_Braum19"
-              }
-            ]
-          },
           "DA_Artifact_HorizonFocus": {
             "type": "artifact",
             "name": "Horizon Focus",
             "comps": [
               {
                 "comp": 1,
+                "tier": "A",
+                "holder": "DA_Braum19"
+              }
+            ]
+          },
+          "DA_Artifact_TheIndomitable": {
+            "type": "artifact",
+            "name": "The Indomitable",
+            "comps": [
+              {
+                "comp": 1,
                 "tier": "B",
                 "holder": "DA_Braum19"
+              }
+            ]
+          },
+          "DA_SpearOfShojinRadiant": {
+            "type": "radiant",
+            "name": "Radiant Spear of Shojin",
+            "comps": [
+              {
+                "comp": 3,
+                "tier": "S",
+                "holder": "DA_Jax19"
               },
               {
                 "comp": 6,
                 "tier": "S",
-                "holder": "DA_Amumu19"
+                "holder": "DA_Senna19"
               }
             ]
           },
@@ -19206,22 +19229,6 @@
                 "comp": 3,
                 "tier": "A",
                 "holder": "DA_Jax19"
-              }
-            ]
-          },
-          "DA_SpearOfShojinRadiant": {
-            "type": "radiant",
-            "name": "Radiant Spear of Shojin",
-            "comps": [
-              {
-                "comp": 3,
-                "tier": "S",
-                "holder": "DA_Jax19"
-              },
-              {
-                "comp": 6,
-                "tier": "S",
-                "holder": "DA_Senna19"
               }
             ]
           },
@@ -19286,8 +19293,8 @@
             "comps": [
               {
                 "comp": 5,
-                "tier": "A",
-                "holder": "DA_Garen19"
+                "tier": "S",
+                "holder": null
               },
               {
                 "comp": 7,
@@ -19309,27 +19316,6 @@
                 "comp": 5,
                 "tier": "S",
                 "holder": null
-              },
-              {
-                "comp": 11,
-                "tier": "S",
-                "holder": null
-              }
-            ]
-          },
-          "DA_Heartsteel19_Emblem": {
-            "type": "emblem",
-            "name": "Heartsteel Emblem",
-            "comps": [
-              {
-                "comp": 5,
-                "tier": "A",
-                "holder": null
-              },
-              {
-                "comp": 9,
-                "tier": "S",
-                "holder": "DA_Leona19"
               }
             ]
           },
@@ -19339,7 +19325,7 @@
             "comps": [
               {
                 "comp": 6,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Yasuo19"
               }
             ]
@@ -19377,7 +19363,7 @@
               },
               {
                 "comp": 10,
-                "tier": "A",
+                "tier": "S",
                 "holder": "DA_Yuumi19"
               }
             ]
@@ -19388,7 +19374,7 @@
             "comps": [
               {
                 "comp": 8,
-                "tier": "B",
+                "tier": "C",
                 "holder": null
               },
               {
@@ -19408,6 +19394,28 @@
                 "holder": "DA_DrMundo19"
               }
             ]
+          },
+          "DA_Heartsteel19_Emblem": {
+            "type": "emblem",
+            "name": "Heartsteel Emblem",
+            "comps": [
+              {
+                "comp": 9,
+                "tier": "S",
+                "holder": "DA_Leona19"
+              }
+            ]
+          },
+          "DA_Manager19_Emblem": {
+            "type": "emblem",
+            "name": "Manager Emblem",
+            "comps": [
+              {
+                "comp": 9,
+                "tier": "B",
+                "holder": null
+              }
+            ]
           }
         }
       },
@@ -19415,7 +19423,7 @@
         "id": "tftacademy",
         "name": "TFT Academy",
         "url": "https://tftacademy.com/tierlist/comps",
-        "updatedAt": "2027-01-01T05:08:45Z",
+        "updatedAt": "2027-01-01T11:10:55Z",
         "stats": false,
         "comps": [
           {
@@ -23495,8 +23503,8 @@
       "name": "TFT Flow",
       "url": "https://tftflow.com"
     },
-    "lastUpdated": "2027-01-01 00:08:45",
-    "updatedAt": "2027-01-01T05:08:45Z",
+    "lastUpdated": "2027-01-01 06:10:55",
+    "updatedAt": "2027-01-01T11:10:55Z",
     "status": "live"
   }
 }
